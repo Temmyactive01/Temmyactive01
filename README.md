@@ -9,7 +9,7 @@ I'm a hardworking person with good communication skills and a willingness to lea
 - Build web and mobile apps with AI tools like Claude Code
 - Contribute to my HNG team's Next.js project through pull requests
 
-  ## Things I've built
+## Things I've built
 - **SkillForge** – a learning and development platform for companies
 - **Igbadun Bites** – a food app, on web and mobile
 - **Gem Rush** – a small browser game
